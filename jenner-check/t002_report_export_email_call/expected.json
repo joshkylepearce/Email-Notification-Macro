@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-20T11:35:00Z",
+  "_captured_run_id": "r_93caad9f18bb4789aec6071783c31a6f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote distribution_list (2 rows, 2 columns).",
+    "NOTE: PROC EXPORT data=sashelp.class",
+    "NOTE: Exported 19 rows to",
+    "NOTE: RESOLVED_TO='sender@example.com'",
+    "NOTE: RESOLVED_CC='reviewer@example.com'"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

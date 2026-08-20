@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-20T11:30:00Z",
+  "_captured_run_id": "r_7a477deca7d84f0d84d663fde6fb1faf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote distribution_list (5 rows, 2 columns).",
+    "NOTE: Read 5 rows from Distribution_List.",
+    "NOTE: RESOLVED_TO='sender@example.com' 'recipient1@example.com' 'recipient2@example.com'",
+    "NOTE: RESOLVED_CC='reviewer@example.com'",
+    "NOTE: RESOLVED_BCC='archive@example.com'"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

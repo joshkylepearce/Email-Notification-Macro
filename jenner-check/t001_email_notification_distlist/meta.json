@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_email_notification_distlist",
+  "source_file": "Email Notification Macro.sas",
+  "source_blob_sha": "5ef0cb65b578019fe31371d351b5f93f4dec1c3b",
+  "source_commit": "29d7f4f0cd7fdce270cbaf1bec681f16ae21e82b",
+  "notes": "Exercises the email_notification macro's distribution-list resolution logic (data _null_ walking Distribution_List with quote/trim/catx/call symput), unmodified from the source. Mock 5-row distribution list with example.com addresses replaces the real Gmail/GitHub recipients. The macro's final filename-outbox-email send step (SAS's EMAIL access method) is not supported by Jenner -- no SMTP transport in a sandboxed runner -- so the bundle verifies the resolved to/cc/bcc/from macro variables via %put instead of attempting to send mail."
+}
