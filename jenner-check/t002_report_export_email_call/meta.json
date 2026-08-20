@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_report_export_email_call",
+  "source_file": "Email Notification Macro.sas",
+  "source_blob_sha": "5ef0cb65b578019fe31371d351b5f93f4dec1c3b",
+  "source_commit": "29d7f4f0cd7fdce270cbaf1bec681f16ae21e82b",
+  "notes": "Exercises the source repo's 'Example 2: SASHELP.RENT' pattern: the report_month macro built from %sysfunc(intnx(month,\"&sysdate.\"d,-1),monyy7.), the outfile-name construction, PROC EXPORT dbms=xlsx, and a second email_notification call, unmodified from the source. Two substitutions: the hardcoded UNC output path (\\\\sasebi\\SAS User Data\\Josh Pearce\\DATA) is redirected to a relative './' path, and SASHELP.RENT (not present in this runner's SASHELP library) is replaced with SASHELP.CLASS. expected.json intentionally does not pin the report_month value or the export filename since intnx(sysdate) drifts month to month; it pins the date-independent NOTE lines only so the bundle stays reproducible indefinitely. As in t001, the macro's mail-send step is verified via %put in place of filename-outbox-email, which Jenner does not support."
+}
